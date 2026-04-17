@@ -1,0 +1,7 @@
+com.example.uilauncher.app-resValues-0 D:\gemini code dir\Ui launcher\app\build\generated\res\resValues\debug
+com.example.uilauncher.app-updated_navigation_xml-1 D:\gemini code dir\Ui launcher\app\build\generated\updated_navigation_xml\debug
+com.example.uilauncher.app-packageDebugResources-2 D:\gemini code dir\Ui launcher\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.uilauncher.app-packageDebugResources-3 D:\gemini code dir\Ui launcher\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.uilauncher.app-debug-4 D:\gemini code dir\Ui launcher\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.uilauncher.app-debug-5 D:\gemini code dir\Ui launcher\app\src\debug\res
+com.example.uilauncher.app-main-6 D:\gemini code dir\Ui launcher\app\src\main\res
